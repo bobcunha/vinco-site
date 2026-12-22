@@ -202,7 +202,7 @@ function drawMap(){const t=T[ten];let s='<defs><pattern id="g" width="40" height
   p.addEventListener('click',()=>{openBin(b)})})}
 const stName=s=>s==='vazia'?'Vazia':s==='cheia'?'Cheia':'Com problema';
 function kpis(){const t=T[ten];$('#kT').textContent=t.bins.length;$('#kP').textContent=t.bins.filter(b=>b.st!=='vazia').length;$('#kR').textContent=t.done;
- $('#kM').textContent=t.times.length?Math.round(t.times.reduce((a,b)=>a+b,0)/t.times.length)+' min':'–'}
+ $('#kM').textContent=t.times.length?Math.round(t.times.reduce((a,b)=>a+b,0)/t.times.length)+' min':'0 min'}
 function list(){const t=T[ten],L=$('#list');const op=t.oc.filter(o=>!o.ok);
  if(!op.length){L.innerHTML='<div class="emp">Nenhuma ocorrência aberta.<br>Reporte um problema pelo celular ao lado.</div>';return}
  L.innerHTML=op.map(o=>`<div class="it" data-id="${o.uid}"><i class="dot" style="background:${o.ty.c}"></i><div><b>${o.ty.t} · ${o.b.id}</b><span>${o.b.rua}, ${o.b.bairro} · ${o.h}${o.foto?' · 📷 foto':''}</span></div><button class="res">Resolver</button></div>`).join('');
