@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /margot/
+Disallow: /pudim/
+Disallow: /smarttrash/
