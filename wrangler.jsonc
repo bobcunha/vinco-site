@@ -1,0 +1,10 @@
+{
+  // Site estático da Vinco servido pela Cloudflare (Workers Static Assets)
+  "name": "vinco-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
