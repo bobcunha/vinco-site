@@ -393,6 +393,18 @@ body>nav.nav-up{transform:translateY(-110%)}
 body>nav.nav-bg{background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-bottom-color:color-mix(in srgb,var(--ink) 8%,transparent)}
 
 
+
+/* portfólio no celular: as 3 opções sempre visíveis, lado a lado, fáceis de tocar */
+@media(max-width:700px){
+ .pf-sw{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch;width:100%;overflow:visible!important;border-radius:22px;padding:5px}
+ .pf-ind{border-radius:17px;top:5px;bottom:5px}
+ .pf-sw button{flex-direction:column;justify-content:center;align-items:center;gap:.4rem;min-height:84px;padding:.55rem .25rem!important;border-radius:17px;text-align:center;-webkit-tap-highlight-color:transparent}
+ .pf-sw img{width:38px!important;height:38px!important}
+ .pf-sw b{font-size:.84rem;white-space:normal;line-height:1.15}
+ .pf-sw b em,.pf-sw small{display:none!important}
+ .pf-sw button[aria-selected=true] img{filter:none;box-shadow:0 0 0 2px rgba(255,255,255,.55)}
+ .pf-bg img.on{opacity:.18}
+}
 </style>
 </head>
 <body>
