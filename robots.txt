@@ -3,3 +3,5 @@ Allow: /
 Disallow: /margot/
 Disallow: /pudim/
 Disallow: /smarttrash/
+
+Sitemap: https://agenciavinco.com.br/sitemap.xml
